@@ -1,0 +1,78 @@
+.service-card {
+  &__icon {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  &__title {
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  &__text {
+    font-size: 14px;
+    color: #999;
+  }
+}
+
+.team-card {
+  text-align: center;
+
+  img {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  &__name {
+    font-weight: 700;
+  }
+
+  &__position {
+    font-size: 14px;
+    color: #999;
+  }
+}
+.service-card {
+  display: flex;
+  gap: 20px;
+  text-align: left;
+
+  &__icon {
+    font-size: 32px;
+    color: $color-main;
+  }
+
+  &__title {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  &__text {
+    font-size: 15px;
+    color: #999;
+    line-height: 1.6;
+  }
+}
+.team-card {
+  text-align: center;
+
+  img {
+    width: 100%;
+    display: block;
+  }
+
+  &__name {
+    margin-top: 25px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  &__position {
+    font-size: 15px;
+    color: #999;
+    font-style: italic;
+  }
+}
